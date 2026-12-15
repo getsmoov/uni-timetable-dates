@@ -334,7 +334,7 @@
         },
         {
           "event": "Class allocation for the second half of 2027, including Spring, opens.",
-          "milestone": "",
+          "milestone": "allocation",
           "status": "published",
           "date_text": "Wednesday 7 April 2027, 9am",
           "start_date": "2027-04-07",
@@ -708,7 +708,7 @@
       "uni_slug": "uq",
       "teaching_period": "Semester 1 2027",
       "class_system": "My Timetable",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-15",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/uq",
       "events": [
@@ -723,7 +723,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "My Timetable preferencing closes.",
@@ -736,7 +736,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Personal timetables released, and My Timetable opens for allocation adjustment.",
@@ -749,7 +749,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Allocation adjustment finishes.",
@@ -762,7 +762,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         }
       ]
     },
@@ -936,7 +936,7 @@
       "uni_slug": "melbourne",
       "teaching_period": "Semester 1 2027",
       "class_system": "MyTimetable",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-15",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/melbourne",
       "events": [
@@ -951,7 +951,7 @@
           "end_time": "10:00",
           "source_label": "Melbourne class timetable key dates",
           "source_url": "https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Preference period opens. Select and submit your class timetable preferences.",
@@ -964,7 +964,7 @@
           "end_time": "",
           "source_label": "Melbourne class timetable key dates",
           "source_url": "https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Preferences close. MyTimetable is unavailable while the timetable team creates class timetables.",
@@ -977,7 +977,7 @@
           "end_time": "",
           "source_label": "Melbourne class timetable key dates",
           "source_url": "https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Class timetables released, and the review period opens to adjust classes.",
@@ -990,7 +990,7 @@
           "end_time": "",
           "source_label": "Melbourne class timetable key dates",
           "source_url": "https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         },
         {
           "event": "Review period closes. Some subjects close earlier, and MyTimetable shows each subject's closing time.",
@@ -1003,7 +1003,7 @@
           "end_time": "",
           "source_label": "Melbourne class timetable key dates",
           "source_url": "https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-15"
         }
       ]
     },
@@ -1057,7 +1057,7 @@
         },
         {
           "event": "Timetables released, and the review and adjust period opens.",
-          "milestone": "",
+          "milestone": "adjustment",
           "status": "published",
           "date_text": "Wednesday 27 January 2027, 9am",
           "start_date": "2027-01-27",
@@ -1318,7 +1318,7 @@
       "uni_slug": "western-sydney",
       "teaching_period": "Autumn 2027",
       "class_system": "My Timetable",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-15",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/western-sydney",
       "events": [
@@ -1333,7 +1333,7 @@
           "end_time": "",
           "source_label": "WSU My Timetable page",
           "source_url": "https://www.westernsydney.edu.au/students/enrolment/my-timetable/class",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-15"
         }
       ]
     },
