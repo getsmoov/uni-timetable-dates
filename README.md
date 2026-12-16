@@ -2,9 +2,9 @@
 
 An open dataset of class allocation, preference and timetable release dates for 17 Australian universities for the first teaching period of 2027.
 
-It covers 94 rows across Semester 1, Term 1 (UNSW), Autumn (UTS and Western Sydney), Session 1 (Macquarie) and Study Period 1 (Notre Dame).
+It covers 101 rows across Semester 1, Term 1 (UNSW), Autumn (UTS and Western Sydney), Session 1 (Macquarie) and Study Period 1 (Notre Dame).
 
-Universities included: ACU, UNSW, UON (Newcastle), UTS, La Trobe, Monash, Victoria University, Macquarie, UQ, Notre Dame, QUT, Melbourne, USYD, RMIT, ANU, Western Sydney and UTAS. Western Sydney hasn't published its 2027 dates yet, so its only row is TBC.
+Universities included: ACU, UNSW, UON (Newcastle), UTS, La Trobe, Monash, Victoria University, Macquarie, UQ, Notre Dame, QUT, Melbourne, USYD, RMIT, ANU, Western Sydney and UTAS.
 
 ## Files
 
@@ -46,15 +46,14 @@ UQ,uq,Semester 1 2027,My Timetable,My Timetable preferencing closes.,,TBC,TBC,,,
 
 When a university has not published a date yet, `status` is `TBC`, `date_text` is `TBC` and the date and time columns are empty. Nothing is guessed.
 
-There are currently 3 TBC rows:
+There are currently 2 TBC rows:
 
 - UQ preferencing close
-- Western Sydney Autumn 2027 My Timetable dates
 - UTAS class registration opening
 
 ## Sourcing and notes
 
-Every row comes from the university's own page. Each row includes `source_label`, `source_url` and `checked_on` (the day Smoov last checked that source, between 24 November and 15 December 2026).
+Every row comes from the university's own page. Each row includes `source_label`, `source_url` and `checked_on` (the day Smoov last checked that source, between 24 November and 17 December 2026).
 
 Per-university notes in `data/allocation-dates-2027.json` include:
 
