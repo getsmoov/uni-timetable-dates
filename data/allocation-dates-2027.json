@@ -157,6 +157,134 @@
       ]
     },
     {
+      "uni": "UTAS",
+      "uni_slug": "utas",
+      "teaching_period": "Semester 1 2027",
+      "class_system": "My Class Registrations",
+      "checked_on": "2026-12-17",
+      "notes": "",
+      "smoov_page": "https://getsmoov.app/universities/utas",
+      "events": [
+        {
+          "event": "Timetable out. Classes with no choice to make, such as whole-of-class lectures, go into eStudent.",
+          "milestone": "timetable",
+          "status": "published",
+          "date_text": "Monday 23 November 2026",
+          "start_date": "2026-11-23",
+          "start_time": "",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS Ask Us: when you can register for classes",
+          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/1610/",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Class registration opens in My Class Registrations for tutorials, workshops and other activities with a choice of classes.",
+          "milestone": "allocation",
+          "status": "published",
+          "date_text": "Monday 7 December 2026, 9am",
+          "start_date": "2026-12-07",
+          "start_time": "09:00",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS Ask Us: when you can register for classes",
+          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/1610/",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Extra places released in full classes.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Wednesday 16 December 2026, 8am",
+          "start_date": "2026-12-16",
+          "start_time": "08:00",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS Ask Us: when you can register for classes",
+          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/1610/",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Extra places released in full classes.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Monday 11 January 2027, 8am",
+          "start_date": "2027-01-11",
+          "start_time": "08:00",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS Ask Us: when you can register for classes",
+          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/1610/",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Extra places released in full classes.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Monday 8 February 2027, 8am",
+          "start_date": "2027-02-08",
+          "start_time": "08:00",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS Ask Us: when you can register for classes",
+          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/1610/",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Orientation.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Monday 15 to Friday 19 February 2027",
+          "start_date": "2027-02-15",
+          "start_time": "",
+          "end_date": "2027-02-19",
+          "end_time": "",
+          "source_label": "UTAS 2027 study periods",
+          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Semester 1 starts.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Monday 22 February 2027",
+          "start_date": "2027-02-22",
+          "start_time": "",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS 2027 study periods",
+          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Last date to enrol in units.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Monday 1 March 2027",
+          "start_date": "2027-03-01",
+          "start_time": "",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS 2027 study periods",
+          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
+          "checked_on": "2026-12-17"
+        },
+        {
+          "event": "Census date.",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Tuesday 16 March 2027",
+          "start_date": "2027-03-16",
+          "start_time": "",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "UTAS 2027 study periods",
+          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
+          "checked_on": "2026-12-17"
+        }
+      ]
+    },
+    {
       "uni": "UON",
       "uni_slug": "newcastle",
       "teaching_period": "Semester 1 2027",
@@ -1425,82 +1553,6 @@
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
           "checked_on": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "uni": "UTAS",
-      "uni_slug": "utas",
-      "teaching_period": "Semester 1 2027",
-      "class_system": "My Class Registrations",
-      "checked_on": "2026-11-27",
-      "notes": "",
-      "smoov_page": "https://getsmoov.app/universities/utas",
-      "events": [
-        {
-          "event": "Class registration in My Class Registrations opens, and the timetable is released.",
-          "milestone": "",
-          "status": "TBC",
-          "date_text": "TBC",
-          "start_date": "",
-          "start_time": "",
-          "end_date": "",
-          "end_time": "",
-          "source_label": "UTAS Ask Us: registering for classes",
-          "source_url": "https://askus.utas.edu.au/app/answers/detail/a_id/2481/~/how-do-i-register-for-class-in-my-timetable",
-          "checked_on": "2026-11-27"
-        },
-        {
-          "event": "Orientation.",
-          "milestone": "",
-          "status": "published",
-          "date_text": "Monday 15 to Friday 19 February 2027",
-          "start_date": "2027-02-15",
-          "start_time": "",
-          "end_date": "2027-02-19",
-          "end_time": "",
-          "source_label": "UTAS 2027 study periods",
-          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
-          "checked_on": "2026-11-27"
-        },
-        {
-          "event": "Semester 1 starts.",
-          "milestone": "",
-          "status": "published",
-          "date_text": "Monday 22 February 2027",
-          "start_date": "2027-02-22",
-          "start_time": "",
-          "end_date": "",
-          "end_time": "",
-          "source_label": "UTAS 2027 study periods",
-          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
-          "checked_on": "2026-11-27"
-        },
-        {
-          "event": "Last date to enrol in units.",
-          "milestone": "",
-          "status": "published",
-          "date_text": "Monday 1 March 2027",
-          "start_date": "2027-03-01",
-          "start_time": "",
-          "end_date": "",
-          "end_time": "",
-          "source_label": "UTAS 2027 study periods",
-          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
-          "checked_on": "2026-11-27"
-        },
-        {
-          "event": "Census date.",
-          "milestone": "",
-          "status": "published",
-          "date_text": "Tuesday 16 March 2027",
-          "start_date": "2027-03-16",
-          "start_time": "",
-          "end_date": "",
-          "end_time": "",
-          "source_label": "UTAS 2027 study periods",
-          "source_url": "https://www.utas.edu.au/key-dates/2027-study-periods",
-          "checked_on": "2026-11-27"
         }
       ]
     }
