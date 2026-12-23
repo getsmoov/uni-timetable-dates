@@ -481,7 +481,7 @@
       "teaching_period": "Semester 1 2027",
       "class_system": "Allocate+",
       "checked_on": "2026-12-15",
-      "notes": "La Trobe says these dates are subject to change.",
+      "notes": "La Trobe says these dates are subject to change. Its closing time on 1 April 2027 isn't confirmed, so finish by 31 March.",
       "smoov_page": "https://getsmoov.app/universities/la-trobe",
       "events": [
         {
@@ -645,7 +645,7 @@
       "uni_slug": "victoria",
       "teaching_period": "Semester 1 2027",
       "class_system": "MyTimetable",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-23",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/victoria",
       "events": [
@@ -660,7 +660,7 @@
           "end_time": "",
           "source_label": "VU MyTimetable page",
           "source_url": "https://www.vu.edu.au/student-experience/manage-your-course/timetables/mytimetable",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Allocation opens for Semester 1 2027, Blocks 1 to 4.",
@@ -673,7 +673,7 @@
           "end_time": "",
           "source_label": "VU MyTimetable page",
           "source_url": "https://www.vu.edu.au/student-experience/manage-your-course/timetables/mytimetable",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Block 1 teaching starts.",
@@ -686,7 +686,7 @@
           "end_time": "",
           "source_label": "VU MyTimetable page",
           "source_url": "https://www.vu.edu.au/student-experience/manage-your-course/timetables/mytimetable",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Block 1 of the four-week blocks (all undergraduates) goes read-only, so you can't change its classes after this.",
@@ -699,7 +699,7 @@
           "end_time": "",
           "source_label": "VU MyTimetable page",
           "source_url": "https://www.vu.edu.au/student-experience/manage-your-course/timetables/mytimetable",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Block 1 of the eight-week postgraduate blocks goes read-only.",
@@ -712,7 +712,7 @@
           "end_time": "",
           "source_label": "VU MyTimetable page",
           "source_url": "https://www.vu.edu.au/student-experience/manage-your-course/timetables/mytimetable",
-          "checked_on": "2026-12-09"
+          "checked_on": "2026-12-23"
         }
       ]
     },
@@ -721,7 +721,7 @@
       "uni_slug": "macquarie",
       "teaching_period": "Session 1 2027",
       "class_system": "eStudent",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-22",
       "notes": "Continuing undergraduates start class registration on different days by cohort, set by credit points left.",
       "smoov_page": "https://getsmoov.app/universities/macquarie",
       "events": [
@@ -736,7 +736,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Enrolment opened for every other 2027 study period, Session 1 included.",
@@ -749,7 +749,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration opens for all new students, and for continuing undergraduates with an Individual Education Access Plan (IEAP).",
@@ -762,7 +762,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration opens for continuing undergraduates in Cohort 1 (40 or fewer credit points left) or with a sports scholarship.",
@@ -775,7 +775,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration opens for all continuing postgraduates.",
@@ -788,7 +788,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration opens for continuing undergraduates in Cohort 2 (50 to 150 credit points left).",
@@ -801,7 +801,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration opens for continuing undergraduates in Cohort 3 (160 or more credit points left).",
@@ -814,7 +814,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class registration closes for everyone.",
@@ -827,7 +827,7 @@
           "end_time": "",
           "source_label": "Macquarie enrolment dates",
           "source_url": "https://students.mq.edu.au/study/enrolling/dates",
-          "checked_on": "2026-11-27"
+          "checked_on": "2026-12-22"
         }
       ]
     },
@@ -836,7 +836,7 @@
       "uni_slug": "uq",
       "teaching_period": "Semester 1 2027",
       "class_system": "My Timetable",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-23",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/uq",
       "events": [
@@ -851,7 +851,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "My Timetable preferencing closes.",
@@ -864,7 +864,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Personal timetables released, and My Timetable opens for allocation adjustment.",
@@ -877,7 +877,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Allocation adjustment finishes.",
@@ -890,7 +890,7 @@
           "end_time": "",
           "source_label": "UQ academic calendar",
           "source_url": "https://about.uq.edu.au/academic-calendar",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         }
       ]
     },
@@ -1140,7 +1140,7 @@
       "uni_slug": "usyd",
       "teaching_period": "Semester 1 2027",
       "class_system": "Sydney Timetable",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-23",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/usyd",
       "events": [
@@ -1155,7 +1155,7 @@
           "end_time": "",
           "source_label": "USYD class timetables key dates",
           "source_url": "https://www.sydney.edu.au/students/timetables/class-timetables.html",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Preference entry opens in Sydney Timetable.",
@@ -1168,7 +1168,7 @@
           "end_time": "",
           "source_label": "USYD preferences page",
           "source_url": "https://www.sydney.edu.au/students/timetables/class-timetables/preferences.html",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Preference entry closes at the end of the day.",
@@ -1181,7 +1181,7 @@
           "end_time": "",
           "source_label": "USYD preferences page",
           "source_url": "https://www.sydney.edu.au/students/timetables/class-timetables/preferences.html",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Timetables released, and the review and adjust period opens.",
@@ -1194,7 +1194,7 @@
           "end_time": "",
           "source_label": "USYD review and adjust page",
           "source_url": "https://www.sydney.edu.au/students/timetables/class-timetables/adjust-timetable.html",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Welcome Program.",
@@ -1207,10 +1207,10 @@
           "end_time": "",
           "source_label": "USYD 2027 calendar (PDF)",
           "source_url": "https://www.sydney.edu.au/content/dam/students/documents/student-wall-calendar.pdf",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
-          "event": "Last day to enrol.",
+          "event": "Last day to enrol for most courses. Some close from 1 January: medicine, dentistry, oral health, physiotherapy, speech pathology, pharmacy practice and Indigenous languages education.",
           "milestone": "",
           "status": "published",
           "date_text": "Friday 19 February 2027",
@@ -1218,9 +1218,9 @@
           "start_time": "",
           "end_date": "",
           "end_time": "",
-          "source_label": "USYD 2027 calendar (PDF)",
-          "source_url": "https://www.sydney.edu.au/content/dam/students/documents/student-wall-calendar.pdf",
-          "checked_on": "2026-12-15"
+          "source_label": "USYD When to enrol page",
+          "source_url": "https://www.sydney.edu.au/students/enrolment/new-course/when-to-enrol.html",
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Semester 1 starts.",
@@ -1233,7 +1233,20 @@
           "end_time": "",
           "source_label": "USYD 2027 calendar (PDF)",
           "source_url": "https://www.sydney.edu.au/content/dam/students/documents/student-wall-calendar.pdf",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
+        },
+        {
+          "event": "Usually the last day to add a unit, if you're already enrolled (end of Week 2).",
+          "milestone": "",
+          "status": "published",
+          "date_text": "Sunday 7 March 2027",
+          "start_date": "2027-03-07",
+          "start_time": "",
+          "end_date": "",
+          "end_time": "",
+          "source_label": "USYD selecting units page",
+          "source_url": "https://www.sydney.edu.au/students/enrolment/selecting-units.html",
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Review and adjust period closes.",
@@ -1246,7 +1259,7 @@
           "end_time": "",
           "source_label": "USYD review and adjust page",
           "source_url": "https://www.sydney.edu.au/students/timetables/class-timetables/adjust-timetable.html",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         },
         {
           "event": "Census date.",
@@ -1259,7 +1272,7 @@
           "end_time": "",
           "source_label": "USYD 2027 calendar (PDF)",
           "source_url": "https://www.sydney.edu.au/content/dam/students/documents/student-wall-calendar.pdf",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-23"
         }
       ]
     },
@@ -1446,7 +1459,7 @@
       "uni_slug": "western-sydney",
       "teaching_period": "Autumn 2027",
       "class_system": "My Timetable",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-22",
       "notes": "",
       "smoov_page": "https://getsmoov.app/universities/western-sydney",
       "events": [
@@ -1461,7 +1474,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Last chance to enter class preferences.",
@@ -1474,7 +1487,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Class timetables out: view and adjust yours in My Timetable.",
@@ -1487,7 +1500,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Autumn teaching starts.",
@@ -1500,7 +1513,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Last day to self-enrol in subjects.",
@@ -1513,7 +1526,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Last chance to change your class timetable.",
@@ -1526,7 +1539,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Census date.",
@@ -1539,7 +1552,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         },
         {
           "event": "Autumn teaching ends.",
@@ -1552,7 +1565,7 @@
           "end_time": "",
           "source_label": "WSU 2027 academic year dates",
           "source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline",
-          "checked_on": "2026-12-17"
+          "checked_on": "2026-12-22"
         }
       ]
     }

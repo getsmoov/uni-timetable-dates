@@ -39,7 +39,7 @@ From `data/allocation-dates-2027.csv`:
 uni,uni_slug,teaching_period,class_system,event,milestone,status,date_text,start_date,start_time,end_date,end_time,source_label,source_url,checked_on
 La Trobe,la-trobe,Semester 1 2027,Allocate+,Preference Entry mode opens.,preferences,published,"Tuesday 15 December 2026, 10:30am",2026-12-15,10:30,,,La Trobe timetable dates,https://www.latrobe.edu.au/students/my-course/enrolment/timetables/dates,2026-12-15
 La Trobe,la-trobe,Semester 1 2027,Allocate+,Preference Entry mode closes.,,published,"Wednesday 27 January 2027, 9am",2027-01-27,09:00,,,La Trobe timetable dates,https://www.latrobe.edu.au/students/my-course/enrolment/timetables/dates,2026-12-15
-UQ,uq,Semester 1 2027,My Timetable,My Timetable preferencing closes.,,TBC,TBC,,,,,UQ academic calendar,https://about.uq.edu.au/academic-calendar,2026-12-09
+UQ,uq,Semester 1 2027,My Timetable,My Timetable preferencing closes.,,TBC,TBC,,,,,UQ academic calendar,https://about.uq.edu.au/academic-calendar,2026-12-23
 ```
 
 ## TBC rows
